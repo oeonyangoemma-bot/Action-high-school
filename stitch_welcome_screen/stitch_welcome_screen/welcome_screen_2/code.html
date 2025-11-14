@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1173d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+            "text-light": "#101922",
+            "text-dark": "#f6f7f8",
+            "subtle-light": "#e3e5e8",
+            "subtle-dark": "#1b2836",
+          },
+          fontFamily: {
+            "display": ["Public Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          keyframes: {
+            fadeInUp: {
+              '0%': {
+                opacity: '0',
+                transform: 'translateY(20px)'
+              },
+              '100%': {
+                opacity: '1',
+                transform: 'translateY(0)'
+              },
+            },
+            slideIn: {
+              '0%': { transform: 'translateX(-100%)' },
+              '100%': { transform: 'translateX(0)' },
+            }
+          },
+          animation: {
+            'fade-in-up': 'fadeInUp 0.5s ease-out forwards',
+            'slide-in': 'slideIn 0.5s ease-out forwards',
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    .feature-item {
+        opacity: 0;
+    }
+    .feature-item.animate-fade-in-up {
+        animation-delay: var(--animation-delay);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col min-h-screen">
+<div class="flex-grow flex flex-col items-center">
+<div class="w-full max-w-md">
+<div class="w-full h-56 bg-center bg-no-repeat bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8a5mn_QmmROQsBAk3_sesgHbkk3emc-Wi_eBaK4JzW4es62AZOot-i8d3ANtS5BX63TcqAAB_3vU4_opCgSVZEClY6DN3qn__amUjvehvwK5BG2y4lxkUjM-Zf90NjTp3ZavCmbZslbBshHPJ0MPEPNsyJohTmaIzsGRuv0TLOa01kQCo4drMzkDhTHBrvi6TGSn1cASB5qzXXmf1MMMZ9Mowpzsgqji3W1pZG4i9Trp5a09b96BTfJudGI07l5iY_tZ1HOhLM5cP");'></div>
+</div>
+<div class="w-full max-w-md p-6 text-center">
+<h1 class="text-3xl font-bold text-text-light dark:text-text-dark">Welcome to Action High</h1>
+<p class="mt-2 text-text-light/80 dark:text-text-dark/80">Your all-in-one school companion.</p>
+</div>
+<div class="w-full max-w-md px-6 space-y-4 mb-6" id="features">
+<div class="feature-item flex items-center space-x-4 p-3 rounded-lg bg-subtle-light dark:bg-subtle-dark" style="--animation-delay: 0.2s;">
+<span class="material-symbols-outlined text-primary text-3xl">calendar_month</span>
+<div>
+<h3 class="font-bold text-text-light dark:text-text-dark">Schedules &amp; Events</h3>
+<p class="text-sm text-text-light/80 dark:text-text-dark/80">Stay updated with your class schedule and school events.</p>
+</div>
+</div>
+<div class="feature-item flex items-center space-x-4 p-3 rounded-lg bg-subtle-light dark:bg-subtle-dark" style="--animation-delay: 0.4s;">
+<span class="material-symbols-outlined text-primary text-3xl">school</span>
+<div>
+<h3 class="font-bold text-text-light dark:text-text-dark">Grades &amp; Assignments</h3>
+<p class="text-sm text-text-light/80 dark:text-text-dark/80">Track your academic progress and upcoming deadlines.</p>
+</div>
+</div>
+<div class="feature-item flex items-center space-x-4 p-3 rounded-lg bg-subtle-light dark:bg-subtle-dark" style="--animation-delay: 0.6s;">
+<span class="material-symbols-outlined text-primary text-3xl">notifications</span>
+<div>
+<h3 class="font-bold text-text-light dark:text-text-dark">Instant Notifications</h3>
+<p class="text-sm text-text-light/80 dark:text-text-dark/80">Receive important announcements and alerts in real-time.</p>
+</div>
+</div>
+</div>
+<div class="w-full max-w-md px-6 space-y-3 mt-auto">
+<p class="text-center font-medium text-text-light/80 dark:text-text-dark/80 mb-3">Select your role to get started:</p>
+<button class="w-full py-3 px-4 rounded-lg bg-primary text-white font-bold text-base transition-transform transform hover:scale-105">
+          Student
+        </button>
+<button class="w-full py-3 px-4 rounded-lg bg-subtle-light dark:bg-subtle-dark text-text-light dark:text-text-dark font-bold text-base transition-transform transform hover:scale-105 hover:bg-primary/20 dark:hover:bg-primary/30">
+          Teacher
+        </button>
+<button class="w-full py-3 px-4 rounded-lg bg-subtle-light dark:bg-subtle-dark text-text-light dark:text-text-dark font-bold text-base transition-transform transform hover:scale-105 hover:bg-primary/20 dark:hover:bg-primary/30">
+          Parent
+        </button>
+<button class="w-full py-3 px-4 rounded-lg bg-subtle-light dark:bg-subtle-dark text-text-light dark:text-text-dark font-bold text-base transition-transform transform hover:scale-105 hover:bg-primary/20 dark:hover:bg-primary/30">
+          Admin
+        </button>
+</div>
+</div>
+<footer class="w-full max-w-md mx-auto p-6 text-center">
+<p class="text-xs text-text-light/60 dark:text-text-dark/60">
+        By continuing, you agree to our Terms of Service and Privacy Policy
+      </p>
+</footer>
+</div>
+<script>
+      document.addEventListener('DOMContentLoaded', () => {
+          const features = document.querySelectorAll('.feature-item');
+          features.forEach(feature => {
+              feature.classList.add('animate-fade-in-up');
+          });
+      });
+  </script>
+
+</body></html>

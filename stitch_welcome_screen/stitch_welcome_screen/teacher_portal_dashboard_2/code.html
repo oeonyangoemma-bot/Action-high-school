@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1173d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col min-h-screen">
+<header class="p-4 bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-20">
+<div class="flex items-center">
+<button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800">
+<svg class="w-6 h-6 text-gray-600 dark:text-gray-400" fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,88H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path></svg>
+</button>
+<h1 class="text-xl font-bold text-center flex-1 text-gray-900 dark:text-white">Messages</h1>
+<button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800">
+<svg class="w-6 h-6 text-gray-600 dark:text-gray-400" fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M112,64a8,8,0,0,1,8-8h88a8,8,0,0,1,0,16H120A8,8,0,0,1,112,64Zm-8,64a8,8,0,0,0,8,8h88a8,8,0,0,0,0-16H120a8,8,0,0,0-8,8Zm0,56a8,8,0,0,0,8,8h88a8,8,0,0,0,0-16H120a8,8,0,0,0-8,8ZM80,56a24,24,0,1,0-24-24A24,24,0,0,0,80,56Zm-24,8a32,32,0,0,0-32,32v8a8,8,0,0,0,8,8H88a8,8,0,0,0,8-8v-8A32,32,0,0,0,64,64Zm0,104a24,24,0,1,0-24-24A24,24,0,0,0,80,168Zm-24,8a32,32,0,0,0-32,32v8a8,8,0,0,0,8,8H88a8,8,0,0,0,8-8v-8A32,32,0,0,0,64,176Z"></path></svg>
+</button>
+</div>
+</header>
+<main class="flex-grow p-4 space-y-4">
+<div class="relative">
+<input class="w-full pl-10 pr-4 py-2 rounded-full bg-white dark:bg-gray-800 border border-transparent focus:border-primary focus:ring-primary" placeholder="Search messages..." type="search"/>
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+<svg class="w-5 h-5 text-gray-400" fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path></svg>
+</div>
+</div>
+<div class="space-y-2">
+<a class="flex items-start gap-4 p-3 rounded-lg bg-white dark:bg-gray-800 shadow-sm" href="#">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCWnlrxA_iwl3NTJyGNLYUk1sWJxcWyRGQtwYpxAM9Y2sB2t6Cvrl4WDjIo6UJ1VZmQqxTQ1lhlxMPTXnyAOHHK3nwLCrFgn-IOFzBHYKvfCX-vygRpPXdr4AyZuTH46zgNOeJE4YAKWg5PM6KHE4rh43s6xTK5IiKfDGWR_rogePyz1mNIST8xtlaIyG8b2riEDJsKbXIJOMzqx711EGx9vUrW_IUiT3drsetiRQ7CLtTUTVNB77Sw0nMaKsCuTTxJUdNeSK8rOQoA");'></div>
+<span class="absolute bottom-0 right-0 block h-3 w-3 rounded-full bg-green-500 border-2 border-white dark:border-gray-800"></span>
+</div>
+<div class="flex-grow">
+<div class="flex items-center justify-between">
+<p class="font-semibold text-gray-900 dark:text-white">Olivia Evans (Parent)</p>
+<p class="text-xs text-gray-400 dark:text-gray-500">10:42 AM</p>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Re: Question about Emily's homework</p>
+<p class="text-sm text-gray-500 dark:text-gray-400 mt-1 truncate">That sounds great, thank you for the clarification!</p>
+</div>
+</a>
+<a class="flex items-start gap-4 p-3 rounded-lg bg-white dark:bg-gray-800 shadow-sm" href="#">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCWnlrxA_iwl3NTJyGNLYUk1sWJxcWyRGQtwYpxAM9Y2sB2t6Cvrl4WDjIo6UJ1VZmQqxTQ1lhlxMPTXnyAOHHK3nwLCrFgn-IOFzBHYKvfCX-vygRpPXdr4AyZuTH46zgNOeJE4YAKWg5PM6KHE4rh43s6xTK5IiKfDGWR_rogePyz1mNIST8xtlaIyG8b2riEDJsKbXIJOMzqx711EGx9vUrW_IUiT3drsetiRQ7CLtTUTVNB77Sw0nMaKsCuTTxJUdNeSK8rOQoA");'></div>
+</div>
+<div class="flex-grow">
+<div class="flex items-center justify-between">
+<p class="font-semibold text-gray-900 dark:text-white">Liam Martinez (Student)</p>
+<p class="text-xs text-gray-400 dark:text-gray-500">Yesterday</p>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">History Project Submission</p>
+<p class="text-sm text-gray-500 dark:text-gray-400 mt-1 truncate">Hi Mr. Anderson, I've attached my history project. Please let me know if you have any feedback.</p>
+</div>
+</a>
+<a class="flex items-start gap-4 p-3 rounded-lg bg-white dark:bg-gray-800 shadow-sm" href="#">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCWnlrxA_iwl3NTJyGNLYUk1sWJxcWyRGQtwYpxAM9Y2sB2t6Cvrl4WDjIo6UJ1VZmQqxTQ1lhlxMPTXnyAOHHK3nwLCrFgn-IOFzBHYKvfCX-vygRpPXdr4AyZuTH46zgNOeJE4YAKWg5PM6KHE4rh43s6xTK5IiKfDGWR_rogePyz1mNIST8xtlaIyG8b2riEDJsKbXIJOMzqx711EGx9vUrW_IUiT3drsetiRQ7CLtTUTVNB77Sw0nMaKsCuTTxJUdNeSK8rOQoA");'></div>
+</div>
+<div class="flex-grow">
+<div class="flex items-center justify-between">
+<p class="font-semibold text-gray-900 dark:text-white">Sophia Rodriguez (Parent)</p>
+<p class="text-xs text-gray-400 dark:text-gray-500">Tuesday</p>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Absence Note for Noah</p>
+<p class="text-sm text-gray-500 dark:text-gray-400 mt-1 truncate">Dear Mr. Anderson, please excuse Noah's absence on Tuesday due to a doctor's appointment.</p>
+</div>
+</a>
+</div>
+<div class="fixed bottom-24 right-4 z-10">
+<button class="bg-primary text-white rounded-full p-4 shadow-lg hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 dark:focus:ring-offset-background-dark">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4v16m8-8H4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+</div>
+</main>
+<footer class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-gray-200 dark:border-gray-800 z-10">
+<nav class="flex justify-around p-2">
+<a class="flex flex-col items-center gap-1 p-2 rounded-lg text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<svg class="w-6 h-6" fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M224,115.55V208a16,16,0,0,1-16,16H168a16,16,0,0,1-16-16V168a8,8,0,0,0-8-8H112a8,8,0,0,0-8,8v40a16,16,0,0,1-16,16H48a16,16,0,0,1-16-16V115.55a16,16,0,0,1,5.17-11.78l80-75.48.11-.11a16,16,0,0,1,21.53,0,1.14,1.14,0,0,0,.11.11l80,75.48A16,16,0,0,1,224,115.55Z"></path></svg>
+<span class="text-xs font-medium">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 rounded-lg text-primary" href="#">
+<div class="relative">
+<svg class="w-6 h-6" fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M224,48H32a8,8,0,0,0-8,8V192a8,8,0,0,0,8,8H224a8,8,0,0,0,8-8V56A8,8,0,0,0,224,48Zm-8,136H40V64H216Zm-88-28a8,8,0,0,1-8-8v-8L45.66,99.51a8,8,0,1,1,8.68-13L120,132.84l65.66-46.33a8,8,0,0,1,8.68,13L136,140v8A8,8,0,0,1,128,156Z"></path></svg>
+<span class="absolute top-0 right-0 transform translate-x-1/2 -translate-y-1/2 bg-red-500 text-white text-[10px] font-bold rounded-full h-4 w-4 flex items-center justify-center">3</span>
+</div>
+<span class="text-xs font-medium">Messages</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 rounded-lg text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<svg class="w-6 h-6" fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M117.25,157.92a60,60,0,1,0-66.5,0A95.83,95.83,0,0,0,3.53,195.63a8,8,0,1,0,13.4,8.74,80,80,0,0,1,134.14,0,8,8,0,0,0,13.4-8.74A95.83,95.83,0,0,0,117.25,157.92ZM40,108a44,44,0,1,1,44,44A44.05,44.05,0,0,1,40,108Zm210.14,98.7a8,8,0,0,1-11.07-2.33A79.83,79.83,0,0,0,172,168a8,8,0,0,1,0-16,44,44,0,1,0-16.34-84.87,8,8,0,1,1-5.94-14.85,60,60,0,0,1,55.53,105.64,95.83,95.83,0,0,1,47.22,37.71A8,8,0,0,1,250.14,206.7Z"></path></svg>
+<span class="text-xs font-medium">Students</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 rounded-lg text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<svg class="w-6 h-6" fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Zm88-29.84q.06-2.16,0-4.32l14.92-18.64a8,8,0,0,0,1.48-7.06,107.21,107.21,0,0,0-10.88-26.25,8,8,0,0,0-6-3.93l-23.72-2.64q-1.48-1.56-3-3L186,40.54a8,8,0,0,0-3.94-6,107.71,107.71,0,0,0-26.25-10.87,8,8,0,0,0-7.06,1.49L130.16,40Q128,40,125.84,40L107.2,25.11a8,8,0,0,0-7.06-1.48A107.6,107.6,0,0,0,73.89,34.51a8,8,0,0,0-3.93,6L67.32,64.27q-1.56,1.49-3,3L40.54,70a8,8,0,0,0-6,3.94,107.71,107.71,0,0,0-10.87,26.25,8,8,0,0,0,1.49,7.06L40,125.84Q40,128,40,130.16L25.11,148.8a8,8,0,0,0-1.48,7.06,107.21,107.21,0,0,0,10.88,26.25,8,8,0,0,0,6,3.93l23.72,2.64q1.49,1.56,3,3L70,215.46a8,8,0,0,0,3.94,6,107.71,107.71,0,0,0,26.25,10.87,8,8,0,0,0,7.06-1.49L125.84,216q2.16.06,4.32,0l18.64,14.92a8,8,0,0,0,7.06,1.48,107.21,107.21,0,0,0,26.25-10.88,8,8,0,0,0,3.93-6l2.64-23.72q1.56-1.48,3-3L215.46,186a8,8,0,0,0,6-3.94,107.71,107.71,0,0,0,10.87-26.25,8,8,0,0,0-1.49-7.06Zm-16.1-6.5a73.93,73.93,0,0,1,0,8.68,8,8,0,0,0,1.74,5.48l14.19,17.73a91.57,91.57,0,0,1-6.23,15L187,173.11a8,8,0,0,0-5.1,2.64,74.11,74.11,0,0,1-6.14,6.14,8,8,0,0,0-2.64,5.1l-2.51,22.58a91.32,91.32,0,0,1-15,6.23l-17.74-14.19a8,8,0,0,0-5-1.75h-.48a73.93,73.93,0,0,1-8.68,0,8,8,0,0,0-5.48,1.74L100.45,215.8a91.57,91.57,0,0,1-15-6.23L82.89,187a8,8,0,0,0-2.64-5.1,74.11,74.11,0,0,1-6.14-6.14,8,8,0,0,0-5.1-2.64L46.43,170.6a91.32,91.32,0,0,1-6.23-15l14.19-17.74a8,8,0,0,0,1.74-5.48,73.93,73.93,0,0,1,0-8.68,8,8,0,0,0-1.74-5.48L40.2,100.45a91.57,91.57,0,0,1,6.23-15L69,82.89a8,8,0,0,0,5.1-2.64,74.11,74.11,0,0,1,6.14-6.14A8,8,0,0,0,82.89,69L85.4,46.43a91.32,91.32,0,0,1,15-6.23l17.74,14.19a8,8,0,0,0,5.48,1.74,73.93,73.93,0,0,1,8.68,0,8,8,0,0,0,5.48-1.74L155.55,40.2a91.57,91.57,0,0,1,15,6.23L173.11,69a8,8,0,0,0,2.64,5.1,74.11,74.11,0,0,1,6.14,6.14,8,8,0,0,0,5.1,2.64l22.58,2.51a91.32,91.32,0,0,1,6.23,15l-14.19,17.74A8,8,0,0,0,199.87,123.66Z"></path></svg>
+<span class="text-xs font-medium">Settings</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>

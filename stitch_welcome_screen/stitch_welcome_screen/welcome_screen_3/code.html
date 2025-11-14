@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Profile</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1173d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+            "text-light": "#101922",
+            "text-dark": "#f6f7f8",
+            "subtle-light": "#e3e5e8",
+            "subtle-dark": "#1b2836",
+          },
+          fontFamily: {
+            "display": ["Public Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: 100dvh;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="flex flex-col min-h-screen">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="max-w-md mx-auto px-4">
+<div class="flex items-center justify-between py-4">
+<button class="p-2 -ml-2 rounded-full hover:bg-subtle-light dark:hover:bg-subtle-dark">
+<span class="material-symbols-outlined">
+              arrow_back
+            </span>
+</button>
+<h1 class="text-xl font-bold">My Profile</h1>
+<button class="p-2 -mr-2 rounded-full hover:bg-subtle-light dark:hover:bg-subtle-dark">
+<span class="material-symbols-outlined">
+              logout
+            </span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="max-w-md mx-auto p-4 space-y-6">
+<div class="flex flex-col items-center space-y-4">
+<div class="relative">
+<img alt="Student profile picture" class="w-28 h-28 rounded-full object-cover border-4 border-white dark:border-subtle-dark" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8a5mn_QmmROQsBAk3_sesgHbkk3emc-Wi_eBaK4JzW4es62AZOot-i8d3ANtS5BX63TcqAAB_3vU4_opCgSVZEClY6DN3qn__amUjvehvwK5BG2y4lxkUjM-Zf90NjTp3ZavCmbZslbBshHPJ0MPEPNsyJohTmaIzsGRuv0TLOa01kQCo4drMzkDhTHBrvi6TGSn1cASB5qzXXmf1MMMZ9Mowpzsgqji3W1pZG4i9Trp5a09b96BTfJudGI07l5iY_tZ1HOhLM5cP"/>
+<button class="absolute bottom-0 right-0 bg-primary text-white rounded-full p-2 hover:bg-primary/90">
+<span class="material-symbols-outlined text-base">
+                edit
+              </span>
+</button>
+</div>
+<div class="text-center">
+<h2 class="text-2xl font-bold">Jessica Pearson</h2>
+<p class="text-text-light/70 dark:text-text-dark/70">Grade 11 | Student ID: 12345</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="bg-white dark:bg-subtle-dark p-4 rounded-lg">
+<div class="flex justify-between items-center mb-3">
+<h3 class="font-bold text-lg">Personal Information</h3>
+<button class="text-primary font-semibold text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-base">edit</span>
+                Edit
+              </button>
+</div>
+<div class="space-y-3 text-sm">
+<div class="flex justify-between">
+<span class="text-text-light/70 dark:text-text-dark/70">Full Name</span>
+<span class="font-medium text-right">Jessica Pearson</span>
+</div>
+<div class="flex justify-between">
+<span class="text-text-light/70 dark:text-text-dark/70">Date of Birth</span>
+<span class="font-medium">October 25, 2007</span>
+</div>
+<div class="flex justify-between">
+<span class="text-text-light/70 dark:text-text-dark/70">Gender</span>
+<span class="font-medium">Female</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-subtle-dark p-4 rounded-lg">
+<div class="flex justify-between items-center mb-3">
+<h3 class="font-bold text-lg">Contact Details</h3>
+<button class="text-primary font-semibold text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-base">edit</span>
+                Edit
+              </button>
+</div>
+<div class="space-y-3 text-sm">
+<div class="flex justify-between items-start">
+<span class="text-text-light/70 dark:text-text-dark/70">Address</span>
+<span class="font-medium text-right">123 Maple Street<br/>Springfield, IL 62704</span>
+</div>
+<div class="flex justify-between">
+<span class="text-text-light/70 dark:text-text-dark/70">Email</span>
+<span class="font-medium">j.pearson@email.com</span>
+</div>
+<div class="flex justify-between">
+<span class="text-text-light/70 dark:text-text-dark/70">Phone</span>
+<span class="font-medium">(555) 123-4567</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-subtle-dark p-4 rounded-lg">
+<h3 class="font-bold text-lg mb-3">Academic Records</h3>
+<div class="space-y-3 text-sm">
+<div class="flex justify-between items-center bg-background-light dark:bg-background-dark p-3 rounded-md">
+<div>
+<p class="font-semibold">Current GPA</p>
+<p class="text-2xl font-bold text-primary">3.85</p>
+</div>
+<a class="text-primary font-semibold text-sm flex items-center gap-1" href="#">
+                  View Details
+                  <span class="material-symbols-outlined text-base">arrow_forward_ios</span>
+</a>
+</div>
+<a class="flex justify-between items-center bg-background-light dark:bg-background-dark p-3 rounded-md hover:bg-subtle-light dark:hover:bg-subtle-dark/70" href="#">
+<p class="font-semibold">Attendance</p>
+<span class="material-symbols-outlined text-text-light/70 dark:text-text-dark/70">chevron_right</span>
+</a>
+<a class="flex justify-between items-center bg-background-light dark:bg-background-dark p-3 rounded-md hover:bg-subtle-light dark:hover:bg-subtle-dark/70" href="#">
+<p class="font-semibold">Report Cards</p>
+<span class="material-symbols-outlined text-text-light/70 dark:text-text-dark/70">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

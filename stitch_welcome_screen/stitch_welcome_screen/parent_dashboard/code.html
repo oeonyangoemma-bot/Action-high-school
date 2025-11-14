@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Public+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1173d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Public Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="flex flex-col h-full">
+<header class="flex items-center justify-between p-4 bg-background-light dark:bg-background-dark sticky top-0 z-10 border-b border-primary/20 dark:border-primary/30">
+<button class="text-black dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-lg font-bold text-black dark:text-white">Dashboard</h1>
+<div class="w-8"></div>
+</header>
+<main class="flex-grow p-4 space-y-6">
+<section class="flex items-center gap-4">
+<div class="w-24 h-24 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBg3MXWrRIeMIjTalEBjaJ-KPZBymeaFFuOH4u70yAcyVrfPaqpfvmNfm7BNYU58nLhDfQwl_bCNzf2caXT0IPw1PWRfMdJQ6ijRrXgQyKGMecPcfs_k766T_K0dMw3q78heEMRjxOAuOTKJov4PZg-V0yoxpaBwKQlXulRY3iskOf9So3JkY6u0_An_OJ-PNOU_h7UAMa2QpnJzWreN89_NGINaPt2uN2HUPGT3us6roX86nRI_F_3cisWbju6E46u10wlPXrEsCe5");'></div>
+<div>
+<h2 class="text-2xl font-bold text-black dark:text-white">Emily Carter</h2>
+<p class="text-black/60 dark:text-white/60">Parent</p>
+</div>
+</section>
+<section>
+<h3 class="text-xl font-bold mb-4 text-black dark:text-white">My Children</h3>
+<div class="flex items-center gap-4 p-4 rounded-lg bg-background-light dark:bg-background-dark border border-primary/20 dark:border-primary/30">
+<div class="w-14 h-14 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC3GjzSCLur_w97jyB_FoDOmtwa-kUe-zxf0u2YoEwV7dfrnN-LfcGhfDtObu1H6ESKBf7rp6vw7B94F92Q7GpV7U4jzcOFBvDtTCpCIPpvCrZviOKDVzxFwHOrwFwOP5Kc84MYJVOv7E_xEBIZJF1amU6UQ8c6-DhqakQBPljdIeHU0Zp43xR9K-tl6nm_ZUyNMKIpuwe0xclUmpVKPxFvroo3VWZ_u_n8QKkw-MVLCkbbwd1gKXo-sElOc8OD-UMAdbRLTNgvhy07");'></div>
+<div class="flex-1">
+<p class="font-medium text-black dark:text-white">Ethan Carter</p>
+<p class="text-sm text-black/60 dark:text-white/60">Grade 10</p>
+</div>
+<button class="text-black dark:text-white">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</section>
+<section>
+<h3 class="text-xl font-bold mb-4 text-black dark:text-white">Quick Actions</h3>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex flex-col items-center justify-center gap-2 p-4 rounded-lg bg-primary text-white text-center font-bold">
+<span class="material-symbols-outlined text-3xl">grading</span>
+<span>View Grades</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 p-4 rounded-lg bg-primary/20 dark:bg-primary/30 text-black dark:text-white text-center font-bold">
+<span class="material-symbols-outlined text-3xl">event_available</span>
+<span>Attendance</span>
+</button>
+</div>
+</section>
+<section>
+<h3 class="text-xl font-bold mb-4 text-black dark:text-white">Communication</h3>
+<div class="space-y-3">
+<div class="flex items-center gap-4 p-4 rounded-lg bg-background-light dark:bg-background-dark border border-primary/20 dark:border-primary/30">
+<div class="w-14 h-14 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCYp7GhkUel3S6w_IcDFO8TDFB1z6eiH-dhx6lSRstQYF-Gmu_rwUigMF__5DffbzIhDlwWhh1QnrjWqwAKmeQB6VaZ3aF37cEJ7pKJevUqhh1Vcay3_1UEAE-QuR5nsDIuEo8O33B5UtBNjEf2cfVrUvmOOVanL_PXSNoKJT9Rp6k1RLPRYVADPcJ87NroOQK0v6tXpSvINHZPAgNleNdWgegZ_WblYHgPxHJ8jh7zclvfsqdgGQnjCT-qtFmKajCypUIaCBVmeYLm");'></div>
+<div class="flex-1">
+<p class="font-medium text-black dark:text-white">Ms. Johnson</p>
+<p class="text-sm text-black/60 dark:text-white/60">Math Teacher</p>
+</div>
+<button class="text-primary">
+<span class="material-symbols-outlined">chat</span>
+</button>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-lg bg-background-light dark:bg-background-dark border border-primary/20 dark:border-primary/30">
+<div class="w-14 h-14 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB5pVhVlhlCa8kf9BrW3-jmSy1L6bzC6aLR1UCAxb4bmfDsNGfO2CNU2_utWPfNklNJ6KoNUMq6QaoFK1MYr07cM8rYInYcCKYk5dLKvUCkHBmTGQzDUTJove4qJyuwIR6feBks2v-INHbX3yn5jOharI4j1G7NTmwTfGLM-lsWxs1isij5Woht7rFlazVja2u-8FgLx62aEq5OHHiKAW8R-k3-yp7MREaIUt-fqhtBQqMl6ldQeYtHpEbhdqKL699j1Vnq70O9wueQ");'></div>
+<div class="flex-1">
+<p class="font-medium text-black dark:text-white">Mr. Davis</p>
+<p class="text-sm text-black/60 dark:text-white/60">School Principal</p>
+</div>
+<button class="text-primary">
+<span class="material-symbols-outlined">chat</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<nav class="flex justify-around p-2 bg-background-light dark:bg-background-dark border-t border-primary/20 dark:border-primary/30 sticky bottom-0 z-10">
+<a class="flex flex-col items-center gap-1 p-2 rounded text-primary" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-xs font-medium">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 rounded text-black/60 dark:text-white/60" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span class="text-xs font-medium">My Children</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 rounded text-black/60 dark:text-white/60" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-xs font-medium">Messages</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 rounded text-black/60 dark:text-white/60" href="#">
+<span class="material-symbols-outlined">payment</span>
+<span class="text-xs font-medium">Payments</span>
+</a>
+</nav>
+</div>
+</div>
+
+</body></html>
